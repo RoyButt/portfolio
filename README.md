@@ -13,6 +13,10 @@ Most of this work is in private or client repositories, so this page shows **wha
 | [Gulel Hero](projects/gulel-hero.md) | Slingshot bubble-popping game, 1,000 levels | HTML5 Canvas, JavaScript, Expo (Android) | In testing |
 | [Rickshaw Rush](projects/rickshaw-rush.md) | Pseudo-3D 3-lane runner game | HTML5 Canvas, JavaScript, Expo (Android) | In testing |
 
-Open-source AI demos: see pinned repositories.
+## Open-source AI projects (code public)
+| Repo | What it shows |
+|---|---|
+| [agentic-rag-assistant](https://github.com/RoyButt/agentic-rag-assistant) | Claude plans its own searches over a document set (tool use) and answers with citations that are checked against the index |
+| [llm-eval-harness](https://github.com/RoyButt/llm-eval-harness) | A/B testing of prompts with rule checks + LLM-as-judge: correctness, hallucination, abstention, instruction-following |
 
 Contact: roybuttsmarty@gmail.com · linkedin.com/in/rehan-butt-589a0519b
